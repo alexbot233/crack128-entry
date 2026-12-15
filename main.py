@@ -1,5 +1,6 @@
 import os
 
+# SPDX-License-Identifier: MIT
 # ---------------------------------------------------------------------------
 # Design rationale for the 128-bit (really 62-bit) factorer.
 #
